@@ -3,8 +3,9 @@
 **94.1 tok/s on code and 92.6 on reasoning, batch 1, on a 325 W Max-Q card.** Stock FP8 does 42.9.
 With ProCreations' DFlash2 drafter, code reaches **105.3 tok/s**.
 
-Every number below is a Verified run on [LocalMaxxing](https://www.localmaxxing.com), linked, so you can check the
-output, the prompt and the exact launch command. `./start.sh` launches the same images, weights and flags.
+Every speed in the table is a run on [LocalMaxxing](https://www.localmaxxing.com), linked, so you can check the
+output, the prompt and the exact launch command. The code-v1 and reasoning-v1 runs are Verified; the long-prompt runs
+are marked unverified only because that prompt is not one of LocalMaxxing's canonical ones. `./start.sh` launches the same images, weights and flags.
 
 **Recipe page, with the numbers explained:** https://puretensor.systems/models/Nanbeige4.3-33B-1x-RTX-PRO-6000-MaxQ/
 
